@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Event Name // Prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Cinzel+Decorative:wght@700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<canvas id="starfield"></canvas>
+<div class="scanlines" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#hero">
+      <span class="brand-mark">&#9737;</span>
+      <span class="brand-text">LOGO</span>
+    </a>
+
+    <nav class="tabs" id="tabs">
+      <button class="tab-btn active" data-target="mission">Our Mission</button>
+      <button class="tab-btn" data-target="schedule">Schedule</button>
+      <button class="tab-btn" data-target="prizes">Prizes</button>
+      <button class="tab-btn" data-target="faq">FAQ</button>
+      <button class="tab-btn" data-target="sponsors">Sponsors</button>
+      <button class="tab-btn" data-target="contact">Contact</button>
+    </nav>
+
+    <a href="#register" class="register-btn">Register</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="sunburst" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="eyebrow">— Placeholder Tagline —</p>
+      <h1 class="hero-title">EVENT NAME<br>GOES HERE</h1>
+      <p class="hero-sub">A short placeholder description of the event goes here. Replace this text with your own summary and call to action.</p>
+      <div class="hero-actions">
+        <a href="#register" class="btn btn-primary">Register Now</a>
+        <a href="#mission" class="btn btn-ghost">Learn More</a>
+      </div>
+      <div class="countdown" id="countdown" aria-live="polite">
+        <div class="count-block"><span id="cd-days">00</span><label>Days</label></div>
+        <div class="count-block"><span id="cd-hours">00</span><label>Hours</label></div>
+        <div class="count-block"><span id="cd-mins">00</span><label>Mins</label></div>
+        <div class="count-block"><span id="cd-secs">00</span><label>Secs</label></div>
+      </div>
+    </div>
+    <div class="deco-divider" aria-hidden="true"></div>
+  </section>
+
+  <!-- MISSION -->
+  <section class="section" id="mission">
+    <div class="section-inner">
+      <h2 class="section-title"><span class="title-glyph">01</span> Our Mission</h2>
+      <div class="mission-grid">
+        <div class="mission-copy">
+          <p>Placeholder paragraph describing the purpose of this event. Replace this text with your own mission statement and messaging.</p>
+          <p>A second placeholder paragraph with more detail about who this is for, what makes it worthwhile, and what attendees can expect.</p>
+          <ul class="mission-list">
+            <li>Placeholder detail one</li>
+            <li>Placeholder detail two</li>
+            <li>Placeholder detail three</li>
+          </ul>
+        </div>
+        <div class="mission-panel">
+          <div class="panel-ring">
+            <div class="panel-ring-inner">
+              <span class="panel-stat">00</span>
+              <span class="panel-label">Placeholder Stat</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section class="section alt" id="schedule">
+    <div class="section-inner">
+      <h2 class="section-title"><span class="title-glyph">02</span> Schedule</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-node"></div>
+          <div class="timeline-card">
+            <span class="timeline-time">Day 1 &middot; 00:00</span>
+            <h3>Placeholder Event Title</h3>
+            <p>Placeholder description of this schedule item.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-node"></div>
+          <div class="timeline-card">
+            <span class="timeline-time">Day 1 &middot; 00:00</span>
+            <h3>Placeholder Event Title</h3>
+            <p>Placeholder description of this schedule item.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-node"></div>
+          <div class="timeline-card">
+            <span class="timeline-time">Day 2 &middot; 00:00</span>
+            <h3>Placeholder Event Title</h3>
+            <p>Placeholder description of this schedule item.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-node"></div>
+          <div class="timeline-card">
+            <span class="timeline-time">Day 2 &middot; 00:00</span>
+            <h3>Placeholder Event Title</h3>
+            <p>Placeholder description of this schedule item.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-node"></div>
+          <div class="timeline-card">
+            <span class="timeline-time">Day 3 &middot; 00:00</span>
+            <h3>Placeholder Event Title</h3>
+            <p>Placeholder description of this schedule item.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-node"></div>
+          <div class="timeline-card">
+            <span class="timeline-time">Day 3 &middot; 00:00</span>
+            <h3>Placeholder Event Title</h3>
+            <p>Placeholder description of this schedule item.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIZES -->
+  <section class="section" id="prizes">
+    <div class="section-inner">
+      <h2 class="section-title"><span class="title-glyph">03</span> Prizes</h2>
+      <div class="prize-grid">
+        <div class="prize-card gold">
+          <span class="prize-rank">I</span>
+          <h3>First Place</h3>
+          <p class="prize-amount">$0,000</p>
+          <p>Placeholder description of the first place prize.</p>
+        </div>
+        <div class="prize-card silver">
+          <span class="prize-rank">II</span>
+          <h3>Second Place</h3>
+          <p class="prize-amount">$0,000</p>
+          <p>Placeholder description of the second place prize.</p>
+        </div>
+        <div class="prize-card bronze">
+          <span class="prize-rank">III</span>
+          <h3>Third Place</h3>
+          <p class="prize-amount">$0,000</p>
+          <p>Placeholder description of the third place prize.</p>
+        </div>
+      </div>
+      <div class="prize-tracks">
+        <div class="track-chip">Category One</div>
+        <div class="track-chip">Category Two</div>
+        <div class="track-chip">Category Three</div>
+        <div class="track-chip">Category Four</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt" id="faq">
+    <div class="section-inner">
+      <h2 class="section-title"><span class="title-glyph">04</span> FAQ</h2>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-question">Placeholder question one? <span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>Placeholder answer text goes here. Replace with your own content.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Placeholder question two? <span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>Placeholder answer text goes here. Replace with your own content.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Placeholder question three? <span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>Placeholder answer text goes here. Replace with your own content.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Placeholder question four? <span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>Placeholder answer text goes here. Replace with your own content.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Placeholder question five? <span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>Placeholder answer text goes here. Replace with your own content.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPONSORS -->
+  <section class="section" id="sponsors">
+    <div class="section-inner">
+      <h2 class="section-title"><span class="title-glyph">05</span> Sponsors</h2>
+      <p class="sponsors-intro">Placeholder text thanking sponsors for their support.</p>
+      <div class="sponsor-grid">
+        <div class="sponsor-tile">SPONSOR&nbsp;1</div>
+        <div class="sponsor-tile">SPONSOR&nbsp;2</div>
+        <div class="sponsor-tile">SPONSOR&nbsp;3</div>
+        <div class="sponsor-tile">SPONSOR&nbsp;4</div>
+        <div class="sponsor-tile">SPONSOR&nbsp;5</div>
+        <div class="sponsor-tile">SPONSOR&nbsp;6</div>
+      </div>
+      <a href="#contact" class="btn btn-ghost sponsor-cta">Become a Sponsor</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section alt" id="contact">
+    <div class="section-inner">
+      <h2 class="section-title"><span class="title-glyph">06</span> Contact</h2>
+      <div class="contact-grid">
+        <form class="contact-form" id="contactForm">
+          <label>
+            Name
+            <input type="text" name="name" required placeholder="Your Name">
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required placeholder="you@example.com">
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" required placeholder="Your message..."></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+        <div class="contact-info">
+          <p><strong>Email</strong><br>hello@example.com</p>
+          <p><strong>Location</strong><br>Placeholder Venue, Placeholder City</p>
+          <p class="contact-social">
+            <a href="#">Instagram</a>
+            <a href="#">Discord</a>
+            <a href="#">X / Twitter</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGISTER -->
+  <section class="register-cta" id="register">
+    <div class="sunburst small" aria-hidden="true"></div>
+    <h2>Ready to Join?</h2>
+    <p>Placeholder call-to-action text encouraging visitors to register.</p>
+    <a href="#" class="btn btn-primary btn-large">Register Now</a>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Event Name. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
